@@ -5030,7 +5030,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 69.85) (xy 194.31 69.85)
+			(xy 168.91 81.28) (xy 171.45 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5160,7 +5160,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 88.9) (xy 219.71 88.9)
+			(xy 219.71 76.2) (xy 222.25 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5220,7 +5220,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 67.31) (xy 194.31 67.31)
+			(xy 168.91 78.74) (xy 171.45 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5230,7 +5230,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 86.36) (xy 219.71 82.55)
+			(xy 222.25 73.66) (xy 222.25 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5290,7 +5290,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 64.77) (xy 198.12 64.77)
+			(xy 168.91 76.2) (xy 175.26 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5310,7 +5310,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 60.96) (xy 194.31 67.31)
+			(xy 171.45 72.39) (xy 171.45 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5390,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 62.23) (xy 240.03 58.42)
+			(xy 270.51 73.66) (xy 270.51 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5490,7 +5490,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 67.31) (xy 242.57 67.31)
+			(xy 266.7 78.74) (xy 273.05 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5560,7 +5560,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 86.36) (xy 219.71 86.36)
+			(xy 219.71 73.66) (xy 222.25 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5620,7 +5620,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 69.85) (xy 240.03 69.85)
+			(xy 266.7 81.28) (xy 270.51 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5630,7 +5630,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 91.44) (xy 219.71 93.98)
+			(xy 222.25 78.74) (xy 222.25 81.28)
 		)
 		(stroke
 			(width 0)
@@ -5640,7 +5640,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 64.77) (xy 242.57 64.77)
+			(xy 266.7 76.2) (xy 273.05 76.2)
 		)
 		(stroke
 			(width 0)
@@ -5710,7 +5710,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 91.44) (xy 219.71 91.44)
+			(xy 219.71 78.74) (xy 222.25 78.74)
 		)
 		(stroke
 			(width 0)
@@ -5730,7 +5730,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.22 62.23) (xy 240.03 62.23)
+			(xy 266.7 73.66) (xy 270.51 73.66)
 		)
 		(stroke
 			(width 0)
@@ -5750,7 +5750,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 69.85) (xy 240.03 72.39)
+			(xy 270.51 81.28) (xy 270.51 83.82)
 		)
 		(stroke
 			(width 0)
@@ -5770,7 +5770,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 69.85) (xy 194.31 74.93)
+			(xy 171.45 81.28) (xy 171.45 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5846,7 +5846,7 @@
 	)
 	(global_label "Arm{slash}Disarm"
 		(shape input)
-		(at 219.71 88.9 0)
+		(at 222.25 76.2 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5856,7 +5856,7 @@
 		)
 		(uuid "2a18d1b2-705b-442b-a097-582ef68074bb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.1252 88.9 0)
+			(at 236.6652 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5890,7 +5890,7 @@
 	)
 	(global_label "GPS.TX"
 		(shape input)
-		(at 242.57 67.31 0)
+		(at 273.05 78.74 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5900,7 +5900,7 @@
 		)
 		(uuid "2e9e24a6-ac11-451f-b679-679b2de71802")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.0866 67.31 0)
+			(at 282.5666 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6044,7 +6044,7 @@
 	)
 	(global_label "GPS.RX"
 		(shape input)
-		(at 242.57 64.77 0)
+		(at 273.05 76.2 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6054,7 +6054,7 @@
 		)
 		(uuid "6eadc4a5-79af-4a86-bc91-3f2ec9b9d5bf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 252.389 64.77 0)
+			(at 282.869 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6132,7 +6132,7 @@
 	)
 	(global_label "IR_DAT"
 		(shape input)
-		(at 198.12 64.77 0)
+		(at 175.26 76.2 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6142,7 +6142,7 @@
 		)
 		(uuid "b4eaa7a3-e23c-4e5f-ab43-32fc9a65bebb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 207.2738 64.77 0)
+			(at 184.4138 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6288,7 +6288,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Horizontal"
 			(at 341.63 151.13 0)
 			(effects
 				(font
@@ -6488,7 +6488,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 240.03 58.42 0)
+		(at 270.51 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6497,7 +6497,7 @@
 		(fields_autoplaced yes)
 		(uuid "12e357ba-75fe-4c08-82ca-134f06305617")
 		(property "Reference" "#PWR024"
-			(at 240.03 62.23 0)
+			(at 270.51 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6506,7 +6506,7 @@
 			)
 		)
 		(property "Value" "3v3ext"
-			(at 240.03 53.34 0)
+			(at 270.51 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6514,7 +6514,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 58.42 0)
+			(at 270.51 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6523,7 +6523,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 58.42 0)
+			(at 270.51 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6532,7 +6532,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 240.03 58.42 0)
+			(at 270.51 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6554,7 +6554,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 231.14 64.77 0)
+		(at 261.62 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6563,7 +6563,7 @@
 		(fields_autoplaced yes)
 		(uuid "16951cef-5819-4dcc-a380-14e89857cf1a")
 		(property "Reference" "J7"
-			(at 231.775 57.15 0)
+			(at 262.255 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6571,7 +6571,7 @@
 			)
 		)
 		(property "Value" "GPS.v3"
-			(at 231.775 59.69 0)
+			(at 262.255 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6579,7 +6579,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 231.14 64.77 0)
+			(at 261.62 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6588,7 +6588,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 231.14 64.77 0)
+			(at 261.62 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6597,7 +6597,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 231.14 64.77 0)
+			(at 261.62 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7522,7 +7522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "HeltecModule:heltech v4"
+		(property "Footprint" "0_Ghostmesh:heltech v4"
 			(at 93.98 120.65 0)
 			(effects
 				(font
@@ -7680,7 +7680,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 93.98 0)
+		(at 222.25 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7689,7 +7689,7 @@
 		(fields_autoplaced yes)
 		(uuid "80750358-7a7c-46d5-8be2-26625ed12107")
 		(property "Reference" "#PWR018"
-			(at 219.71 100.33 0)
+			(at 222.25 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7698,7 +7698,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 99.06 0)
+			(at 222.25 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7706,7 +7706,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 93.98 0)
+			(at 222.25 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7715,7 +7715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 93.98 0)
+			(at 222.25 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7724,7 +7724,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 93.98 0)
+			(at 222.25 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7746,7 +7746,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 219.71 82.55 0)
+		(at 222.25 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7755,7 +7755,7 @@
 		(fields_autoplaced yes)
 		(uuid "86186ab7-a6e5-4f28-9581-e1f4efadee39")
 		(property "Reference" "#PWR017"
-			(at 219.71 86.36 0)
+			(at 222.25 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7764,7 +7764,7 @@
 			)
 		)
 		(property "Value" "3v3ext"
-			(at 219.71 77.47 0)
+			(at 222.25 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7772,7 +7772,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 82.55 0)
+			(at 222.25 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7781,7 +7781,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 82.55 0)
+			(at 222.25 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7790,7 +7790,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 219.71 82.55 0)
+			(at 222.25 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7946,7 +7946,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 186.69 67.31 0)
+		(at 163.83 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7955,7 +7955,7 @@
 		(fields_autoplaced yes)
 		(uuid "98c34589-5ee4-492b-bb8d-7d6d97334bf5")
 		(property "Reference" "J4"
-			(at 187.325 59.69 0)
+			(at 164.465 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7963,7 +7963,7 @@
 			)
 		)
 		(property "Value" "IR_Receiver"
-			(at 187.325 62.23 0)
+			(at 164.465 73.66 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7971,7 +7971,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 186.69 67.31 0)
+			(at 163.83 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7980,7 +7980,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 186.69 67.31 0)
+			(at 163.83 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7989,7 +7989,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 186.69 67.31 0)
+			(at 163.83 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8083,7 +8083,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Socket")
-		(at 212.09 88.9 180)
+		(at 214.63 76.2 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8092,7 +8092,7 @@
 		(fields_autoplaced yes)
 		(uuid "a7734229-d8d6-4b71-b8b8-b324b67a2c5f")
 		(property "Reference" "J9"
-			(at 212.725 81.28 0)
+			(at 215.265 68.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8100,15 +8100,15 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 212.725 83.82 0)
+			(at 215.265 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 212.09 88.9 0)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+			(at 214.63 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8117,7 +8117,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 212.09 88.9 0)
+			(at 214.63 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8126,7 +8126,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 212.09 88.9 0)
+			(at 214.63 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8601,7 +8601,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 240.03 72.39 0)
+		(at 270.51 83.82 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8610,7 +8610,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba1e0f11-77fd-48a5-a37c-c2b442714502")
 		(property "Reference" "#PWR025"
-			(at 240.03 78.74 0)
+			(at 270.51 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8619,7 +8619,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 240.03 77.47 0)
+			(at 270.51 88.9 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8627,7 +8627,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 240.03 72.39 0)
+			(at 270.51 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8636,7 +8636,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 72.39 0)
+			(at 270.51 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8645,7 +8645,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 240.03 72.39 0)
+			(at 270.51 83.82 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8691,7 +8691,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal"
 			(at 342.9 78.74 0)
 			(effects
 				(font
@@ -8819,7 +8819,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 194.31 74.93 0)
+		(at 171.45 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8828,7 +8828,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9543825-694a-4c70-8e3d-13e1d8f31ec1")
 		(property "Reference" "#PWR013"
-			(at 194.31 81.28 0)
+			(at 171.45 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8837,7 +8837,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 194.31 80.01 0)
+			(at 171.45 91.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8845,7 +8845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 74.93 0)
+			(at 171.45 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8854,7 +8854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 74.93 0)
+			(at 171.45 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8863,7 +8863,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 194.31 74.93 0)
+			(at 171.45 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9173,7 +9173,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 194.31 60.96 0)
+		(at 171.45 72.39 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9182,7 +9182,7 @@
 		(fields_autoplaced yes)
 		(uuid "e6c4d003-3d3e-4e3f-aa53-203485334826")
 		(property "Reference" "#PWR011"
-			(at 194.31 64.77 0)
+			(at 171.45 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9191,7 +9191,7 @@
 			)
 		)
 		(property "Value" "3v3ext"
-			(at 194.31 55.88 0)
+			(at 171.45 67.31 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9199,7 +9199,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 194.31 60.96 0)
+			(at 171.45 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9208,7 +9208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 194.31 60.96 0)
+			(at 171.45 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9217,7 +9217,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 194.31 60.96 0)
+			(at 171.45 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
