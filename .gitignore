@@ -11,12 +11,24 @@ __pycache__/
 # ghostmesh.info deploy credentials — never commit
 ghostmesh.info/parameters.ghostmeshinfo.yaml
 
-*backups/
-*.kicad_prl
-**/fp-info-cache
-*.lck
-*autosave*
-*auto_save*
 # kicad-happy analyzer output (regenerable) + python bytecode caches
 analysis/
 __pycache__/
+
+*-backups
+\#auto_saved_files#
+_autosave-*
+*.lck
+*.bak
+*.ini
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_pcb-bak
+*.kicad_prl-bak
+fp-info-cache
+*Zone.Identifier
+kibot_*.kicad_pcb
+kibot_*.kicad_dru
+*.kicad_prl
+kibot_*.kicad_pro
+

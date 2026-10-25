@@ -11026,7 +11026,7 @@
 				)
 			)
 		)
-		(property "Footprint" "kicad-footprints:heltech v4"
+		(property "Footprint" "HeltecModule:heltech v4"
 			(at 250.19 115.57 0)
 			(effects
 				(font
