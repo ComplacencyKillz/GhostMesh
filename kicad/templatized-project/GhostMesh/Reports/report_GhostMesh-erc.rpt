@@ -1,198 +1,66 @@
-ERC report (2026-10-25T01:15:27+0000, Encoding UTF8)
+ERC report (2026-12-11T22:03:47+0000, Encoding UTF8)
 
 ***** Sheet /
 [lib_symbol_issues]: The current configuration does not include the symbol library 'max17048'
     ; warning
-    @(1.4986 mm, 1.1557 mm): Symbol U6 [MAX17048]
+    @(1.524 mm, 0.508 mm): Symbol U6 [MAX17048]
 
 [endpoint_off_grid]: Symbol pin or wire end off connection grid
     ; warning
-    @(0.9271 mm, 0.546101 mm): Symbol U1 Pin 20 [GPIO16, Bidirectional, Line]
-
-[footprint_link_issues]: The current configuration does not include the footprint library 'HeltecModule'.
-    ; warning
-    @(0.9525 mm, 0.9017 mm): Symbol U1 [heltech_v4]
+    @(0.9144 mm, 0.850901 mm): Symbol U1 Pin 20 [GPIO16, Bidirectional, Line]
 
 [lib_symbol_issues]: The current configuration does not include the symbol library 'personal_kit'
     ; warning
-    @(0.9525 mm, 0.9017 mm): Symbol U1 [heltech_v4]
+    @(0.9398 mm, 1.2065 mm): Symbol U1 [heltech_v4]
 
 ***** Sheet /Block Diagram/
 ***** Sheet /Project Architecture/
 ***** Sheet /Project Architecture/Section A - I2C BUS/
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(1.3589 mm, 1.0668 mm): Symbol #PWR03 Pin 1 [Power input, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(2.3368 mm, 0.5334 mm): Symbol U3 Pin 16 [ADC1, Input, Line]
-
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(2.3368 mm, 0.5334 mm): Symbol U3 Pin 16 [ADC1, Input, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(2.3368 mm, 0.5588 mm): Symbol U3 Pin 15 [ADC2, Input, Line]
-
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(2.3368 mm, 0.5588 mm): Symbol U3 Pin 15 [ADC2, Input, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(2.3368 mm, 0.5842 mm): Symbol U3 Pin 13 [ADC3, Input, Line]
-
-[pin_not_driven]: Input pin not driven by any Output pins
-    ; error
-    @(2.3368 mm, 0.5842 mm): Symbol U3 Pin 13 [ADC3, Input, Line]
+    @(1.3843 mm, 0.4191 mm): Symbol #PWR03 Pin 1 [Power input, Line]
 
 ***** Sheet /Project Architecture/Section B - Non I2C peripherals/
 [pin_not_connected]: Pin not connected
     ; error
-    @(0.9017 mm, 0.546101 mm): Symbol U1 Pin 19 [GPIO15, Bidirectional, Line]
+    @(0.889 mm, 0.850901 mm): Symbol U1 Pin 19 [GPIO15, Bidirectional, Line]
 
 [pin_not_connected]: Pin not connected
     ; error
-    @(0.9271 mm, 0.546101 mm): Symbol U1 Pin 20 [GPIO16, Bidirectional, Line]
+    @(0.9144 mm, 0.850901 mm): Symbol U1 Pin 20 [GPIO16, Bidirectional, Line]
 
 [pin_not_connected]: Pin not connected
     ; error
-    @(0.8382 mm, 0.7747 mm): Symbol U1 Pin 14 [GPIO3, Bidirectional, Line]
+    @(0.9906 mm, 0.850901 mm): Symbol U1 Pin 21 [GPIO17, Bidirectional, Line]
 
 [pin_not_connected]: Pin not connected
     ; error
-    @(1.0033 mm, 0.546101 mm): Symbol U1 Pin 21 [GPIO17, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0287 mm, 0.546101 mm): Symbol U1 Pin 22 [GPIO18, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 0.8255 mm): Symbol U1 Pin 12 [GPIO1, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 0.8763 mm): Symbol U1 Pin 10 [GPIO39, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 0.9017 mm): Symbol U1 Pin 9 [GPIO40, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.6731 mm): Symbol U1 Pin 23 [GPIO19, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.6985 mm): Symbol U1 Pin 24 [GPIO20, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 0.9779 mm): Symbol U1 Pin 6 [GPIO45, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.7239 mm): Symbol U1 Pin 25 [GPIO21, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.7493 mm): Symbol U1 Pin 26 [GPIO26, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 1.0033 mm): Symbol U1 Pin 5 [GPIO46, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 1.0287 mm): Symbol U1 Pin 4 [GPIO37, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 1.0541 mm): Symbol U1 Pin 3 [3v3, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(0.8382 mm, 1.0795 mm): Symbol U1 Pin 2 [3v3, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.8763 mm): Symbol U1 Pin 31 [GPIO35, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.9017 mm): Symbol U1 Pin 32 [GPIO36, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.9271 mm): Symbol U1 Pin 33 [GPIO0, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.9525 mm): Symbol U1 Pin 34 [RST, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 0.9779 mm): Symbol U1 Pin 35 [U0TXD, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 1.0033 mm): Symbol U1 Pin 36 [U0RXD, Bidirectional, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(1.0668 mm, 1.0795 mm): Symbol U1 Pin 39 [5v, Bidirectional, Line]
+    @(1.016 mm, 0.850901 mm): Symbol U1 Pin 22 [GPIO18, Bidirectional, Line]
 
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
-    @(1.0922 mm, 1.1303 mm): Symbol #PWR01 Pin 1 [Power input, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4798 mm, 0.7112 mm): Symbol J1 Pin 1 [Pin_1, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4798 mm, 0.7874 mm): Symbol J1 Pin 4 [Pin_4, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4798 mm, 0.8128 mm): Symbol J1 Pin 5 [Pin_5, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4798 mm, 0.8382 mm): Symbol J1 Pin 6 [Pin_6, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4798 mm, 0.8636 mm): Symbol J1 Pin 7 [Pin_7, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4671 mm, 1.4351 mm): Symbol J2 Pin 2 [Pin_2, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4671 mm, 1.4859 mm): Symbol J2 Pin 4 [Pin_4, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4671 mm, 1.5621 mm): Symbol J2 Pin 7 [Pin_7, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4671 mm, 1.5875 mm): Symbol J2 Pin 8 [Pin_8, Passive, Line]
-
-[pin_not_connected]: Pin not connected
-    ; error
-    @(3.4671 mm, 1.6129 mm): Symbol J2 Pin 9 [Pin_9, Passive, Line]
+    @(1.0795 mm, 1.4351 mm): Symbol #PWR01 Pin 1 [Power input, Line]
 
 [power_pin_not_driven]: Input Power pin not driven by any Output Power pins
     ; error
     @(3.5814 mm, 1.3716 mm): Symbol #PWR012 Pin 1 [Power input, Line]
 
-***** Sheet /Power - Sequencing/
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(0.889 mm, 0.8509 mm): No Connect
+
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(0.9144 mm, 0.8509 mm): No Connect
+
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(0.9906 mm, 0.8509 mm): No Connect
+
+[no_connect_dangling]: Unconnected "no connection" flag
+    ; warning
+    @(1.016 mm, 0.8509 mm): No Connect
+
+***** Sheet /Power/
 ***** Sheet /Revision History/
- ** ERC messages: 47  Errors 43  Warnings 4
+ ** ERC messages: 14  Errors 7  Warnings 7
