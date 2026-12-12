@@ -1,0 +1,5 @@
+Testpoint Ref.,Net,Net Class,X,Y,Side,Pad Type,Value,Footprint
+TP1,SDA,Default,59.1900,9.4800,bottom,SMT,TestPoint,TestPoint_Pad_D1.5mm
+TP2,SCL,Default,59.4909,14.8934,bottom,SMT,TestPoint,TestPoint_Pad_D1.5mm
+TP3,3v3ext,Default,54.3624,14.7558,bottom,SMT,TestPoint,TestPoint_Pad_D1.5mm
+TP5,GND,GND,53.4750,9.4800,bottom,SMT,TestPoint,TestPoint_Pad_D1.5mm

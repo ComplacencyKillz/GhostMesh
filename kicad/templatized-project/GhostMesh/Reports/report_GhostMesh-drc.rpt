@@ -1,0 +1,80 @@
+** Drc report for GhostMesh.kicad_pcb **
+** Created on 2026-12-12T09:11:49+0000 **
+
+** Found 16 DRC violations **
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(144.725 mm, 94.615 mm): Polygon of U3 on B.Mask
+    @(144.1 mm, 95.192 mm): Track [3v3ext] on L6 (SigB), length 0.9670 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(145.55 mm, 92.49 mm): Polygon of U3 on B.Mask
+    @(145.325 mm, 92.2523 mm): Track [3v3ext] on L6 (SigB), length 0.3627 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(144.725 mm, 94.615 mm): Polygon of U3 on B.Mask
+    @(144.1 mm, 95.192 mm): Track [3v3ext] on L6 (SigB), length 0.9670 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(143.1 mm, 94.74 mm): Polygon of U3 on B.Mask
+    @(142.875 mm, 93.115 mm): Track [GND] on L6 (SigB), length 0.2915 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(144.725 mm, 92.165 mm): Polygon of U3 on B.Mask
+    @(143.6 mm, 92.39 mm): Track [3v3ext] on L6 (SigB), length 0.2857 mm
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    ; warning
+    @(144.725 mm, 92.165 mm): Polygon of U3 on B.Mask
+    @(143.6 mm, 92.39 mm): Track [3v3ext] on L6 (SigB), length 0.2857 mm
+
+** Found 0 unconnected pads **
+
+** Found 2 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Do not populate' settings differ.
+    ; warning
+    @(119.38 mm, 76.2 mm): Footprint U1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    ; warning
+    @(119.38 mm, 76.2 mm): Footprint U1
+
+** End of Report **

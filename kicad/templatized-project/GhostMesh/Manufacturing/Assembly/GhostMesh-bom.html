@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <title>Bill of Materials</title>
+
+ <!-- Apply theme immediately to prevent flashing -->
+ <script>
+  (function() {
+    const theme = localStorage.getItem('kibot-theme') || 'auto';
+    if (theme === 'dark' || (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  })();
+ </script>
+
+<style>
+  /* Light colors */
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #222222;
+    --link-color: #0e4e8e;
+
+    /* Tables */
+    --table-header-bg: #0e4e8e; /* Theme style defined */
+    --table-header-text: #ffffff;
+    --table-row-even: #f3f3f3;
+    --table-row-hover: #3e7ebe; /* Theme style defined */
+    --table-border: #dddddd;
+    --table-shadow: rgba(0, 0, 0, 0.15);
+    --table-cl-border: black;
+
+    /* Status Colors */
+    --td-empty0: #F57676;
+    --td-gen0: #DCF5E4;
+    --td-kicad0: #F5DCA9;
+    --td-user0: #DCEFF5;
+    --td-empty1: #FF8080;
+    --td-gen1: #E6FFEE;
+    --td-kicad1: #FFE6B3;
+    --td-user1: #E6F9FF;
+    --td-error: #db1218;
+    --td-warning: #f2e30c;
+    --td-excluded: #C0C0C0;
+    --checkmark: green;
+
+    /* Toggle Button */
+    --btn-bg: #ffffff;
+    --btn-border: #e2e8f0;
+    --btn-hover: #f1f5f9;
+  }
+
+  /* Dark colors */
+  [data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #e2e8f0;
+    --link-color: #38bdf8;
+
+    /* Tables */
+    --table-header-bg: #09335e; /* Theme style defined */
+    --table-header-text: #f8fafc;
+    --table-row-even: #1e1e1e;
+    --table-row-hover: #114b8a; /* Theme style defined */
+    --table-border: #333333;
+    --table-shadow: rgba(0, 0, 0, 0.5);
+    --table-cl-border: #dddddd;
+
+    /* Status Colors (Darker adaptations) */
+    --td-empty0: #7f1d1d;
+    --td-gen0: #14532d;
+    --td-kicad0: #78350f;
+    --td-user0: #164e63;
+    --td-empty1: #991b1b;
+    --td-gen1: #166534;
+    --td-kicad1: #92400e;
+    --td-user1: #0891b2;
+    --td-error: #ef4444;
+    --td-warning: #ca8a04;
+    --td-excluded: #64748b;
+    --checkmark: #4ade80;
+
+    /* Toggle Button */
+    --btn-bg: #1e293b;
+    --btn-border: #334155;
+    --btn-hover: #475569;
+  }
+
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+  }
+
+  a {
+    color: var(--link-color);
+  }
+
+  /* Theme Toggle Button */
+  .theme-toggle {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--btn-bg);
+    border: 1px solid var(--btn-border);
+    color: var(--text-color);
+    border-radius: 6px;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 5px var(--table-shadow);
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+  .theme-toggle:hover {
+    background: var(--btn-hover);
+  }
+  .theme-toggle svg {
+    width: 20px;
+    height: 20px;
+    display: none; /* Handled by JS */
+  }
+
+  .cell-title { vertical-align: bottom; }
+  .cell-info { vertical-align: top; padding: 1em;}
+  .cell-extra-info { vertical-align: top; padding: 1em;}
+  .cell-stats { vertical-align: top; padding: 1em;}
+  .title h1 { font-size:2.5em; font-weight: bold; padding: 0px; margin: 0px; }
+  .h1 { font-size:1.5em; font-weight: bold; }
+  .subtitle { font-size:1.5em; font-weight: bold; }
+  .h2 { font-size:1.5em; font-weight: bold; }
+
+  .td-empty0 { text-align: center; background-color: var(--td-empty0); }
+  .td-gen0 { text-align: center; background-color: var(--td-gen0); }
+  .td-kicad0 { text-align: center; background-color: var(--td-kicad0); }
+  .td-user0 { text-align: center; background-color: var(--td-user0); }
+  .td-empty1 { text-align: center; background-color: var(--td-empty1); }
+  .td-gen1 { text-align: center; background-color: var(--td-gen1); }
+  .td-kicad1 { text-align: center; background-color: var(--td-kicad1); }
+  .td-user1 { text-align: center; background-color: var(--td-user1); }
+  .td-nocolor { text-align: center; }
+
+  .color-ref { margin: 25px 0; }
+  .color-ref th { text-align: left }
+  .color-ref td { padding: 5px 20px; }
+  .head-table { margin-bottom: 2em; }
+  .centered-checkmark { font-size: 30vw; text-align: center; color: var(--checkmark); }
+  /* Sort Header */
+  .tg-sort-header::-moz-selection{background:0 0}
+  .tg-sort-header::selection{background:0 0}.tg-sort-header{cursor:pointer}
+  .tg-sort-header:after{content:'';float:right;border-width:0 5px 5px;border-style:solid;
+                        border-color:#ffffff transparent;visibility:hidden;opacity:.6}
+  .tg-sort-header:hover:after{visibility:visible}
+  .tg-sort-asc:after,.tg-sort-asc:hover:after,.tg-sort-desc:after{visibility:visible;opacity:1}
+  .tg-sort-desc:after{border-bottom:none;border-width:5px 5px 0}
+
+  .content-table {
+    border-collapse: collapse;
+    margin-top: 5px;
+    margin-bottom: 4em;
+    font-size: 0.9em;
+    font-family: sans-serif;
+    min-width: 400px;
+    border-radius: 5px 5px 0 0;
+    overflow: hidden;
+    box-shadow: 0 0 20px var(--table-shadow);
+  }
+  .content-table thead tr { background-color: var(--table-header-bg); color: var(--table-header-text); text-align: left; }
+  .content-table th, .content-table td { padding: 12px 15px; }
+  .content-table tbody tr { border-bottom: 1px solid var(--table-border); }
+  .content-table tbody tr:nth-of-type(even) { background-color: var(--table-row-even); }
+  .content-table tbody tr:last-of-type { border-bottom: 2px solid var(--table-header-bg); }
+  .content-table * tr:hover > td { background-color: var(--table-row-hover) !important; color: #ffffff; }
+</style>
+</head>
+<body>
+
+<!-- Theme Cycle Button -->
+<button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+  <!-- Sun (Light) -->
+  <svg id="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round">
+    <circle cx="12" cy="12" r="5"></circle>
+    <line x1="12" y1="1" x2="12" y2="3"></line>
+    <line x1="12" y1="21" x2="12" y2="23"></line>
+    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+    <line x1="1" y1="12" x2="3" y2="12"></line>
+    <line x1="21" y1="12" x2="23" y2="12"></line>
+    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+  </svg>
+  <!-- Moon (Dark) -->
+  <svg id="icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+  </svg>
+  <!-- Monitor (Auto) -->
+  <svg id="icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+       stroke-linejoin="round">
+    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+    <line x1="8" y1="21" x2="16" y2="21"></line>
+    <line x1="12" y1="17" x2="12" y2="21"></line>
+  </svg>
+</button>
+
+<table class="head-table">
+<tr>
+ <td rowspan="2">
+ </td>
+ <td colspan="2" class="cell-title">
+  <div class="title"><h1>Bill of Materials</h1></div>
+ </td>
+</tr>
+<tr>
+ <td class="cell-info">
+   <b>Schematic</b>: GhostMesh<br>
+   <b>Variant</b>: CHECKED<br>
+   <b>Revision</b>: (Unreleased)<br>
+   <b>Date</b>: 2025-01-12<br>
+   <b>KiCad Version</b>: 9.0.7+1<br>
+ </td>
+ <td class="cell-stats">
+   <b>Component Groups</b>: 14<br>
+   <b>Component Count</b>: 25 (per PCB)<br>
+
+   <b>Fitted Components</b>: 25 (per PCB)<br>
+   <b>Number of PCBs</b>: 1<br>
+   <b>Total Components</b>: 25 (for 1 PCBs)<br>
+ </td>
+</tr>
+</table>
+<h2>Component Groups</h2>
+<table class="content-table">
+ <thead>
+  <tr>
+   <th class="th-gen">Row</th>
+   <th class="th-gen">Quantity Per PCB</th>
+   <th class="th-kicad">References</th>
+   <th class="th-kicad">Value</th>
+   <th class="th-kicad">Datasheet</th>
+   <th class="th-kicad">Footprint</th>
+   <th class="th-user">Description</th>
+   <th class="th-user">Manufacturer</th>
+   <th class="th-user">Manufacturer Part Number</th>
+   <th class="th-user">Supplier Part Number</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr id="0">
+   <td class="td-gen0">1</td>
+   <td class="td-gen0">3</td>
+   <td class="td-kicad0"><div id="C3"></div><div id="C2"></div><div id="C1"></div>C1 C2 C3</td>
+   <td class="td-kicad0">100nF</td>
+   <td class="td-kicad0"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf</a></td>
+   <td class="td-kicad0">C_0603</td>
+   <td class="td-user0">50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS</td>
+   <td class="td-user0">YAGEO</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="1">
+   <td class="td-gen1">2</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="D2"></div>D2</td>
+   <td class="td-kicad1">1N4007W</td>
+   <td class="td-kicad1"><a href="https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309251425_hongjiacheng-1N4007W_C18199088.pdf">https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309251425_hongjiacheng-1N4007W_C18199088.pdf</a></td>
+   <td class="td-kicad1">D_SOD-123FL</td>
+   <td class="td-user1">Independent Type 1A 1kV 1V@1.0A SOD-123FL Diodes - General Purpose ROHS</td>
+   <td class="td-user1">hongjiacheng</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="2">
+   <td class="td-gen0">3</td>
+   <td class="td-gen0">8</td>
+   <td class="td-kicad0"><div id="J11"></div><div id="J10"></div><div id="J9"></div><div id="J7"></div><div id="J4"></div><div id="J3"></div><div id="J2"></div><div id="J1"></div>J1 J2 J3 J4 J7 J9 J10 J11</td>
+   <td class="td-kicad0">Flipper_8_pin</td>
+   <td class="td-empty0">~</td>
+   <td class="td-kicad0">PinHeader_1x08_P2.54mm_Horizontal_chopped</td>
+   <td class="td-user0">Generic connector, single row, 01x08, script generated Generic connector, single row, 01x10, script generated Generic connector, single row, 01x02, script generated Generic connector, single row, 01x03, script generated Generic connector, single row, 01x04, script generated</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="3">
+   <td class="td-gen1">4</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="Q4"></div>Q4</td>
+   <td class="td-kicad1">AO3400A</td>
+   <td class="td-kicad1"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_1811081213_Alpha---Omega-Semicon-AO3400A_C20917.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_1811081213_Alpha---Omega-Semicon-AO3400A_C20917.pdf</a></td>
+   <td class="td-kicad1">Q_SOT-23</td>
+   <td class="td-user1">30V 5.7A 26.5mΩ@10V,5.7A 1.4W 1.5V@250uA 1 N-Channel SOT-23-3L MOSFETs ROHS</td>
+   <td class="td-user1">Alpha & Omega Semicon</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="4">
+   <td class="td-gen0">5</td>
+   <td class="td-gen0">1</td>
+   <td class="td-kicad0"><div id="Q2"></div>Q2</td>
+   <td class="td-kicad0">PZT2222A</td>
+   <td class="td-kicad0"><a href="https://www.onsemi.com/pub/Collateral/PN2222-D.PDF">https://www.onsemi.com/pub/Collateral/PN2222-D.PDF</a></td>
+   <td class="td-kicad0">SOT-223-3_TabPin2</td>
+   <td class="td-user0">1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, SOT-223</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="5">
+   <td class="td-gen1">6</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="R3"></div>R3</td>
+   <td class="td-kicad1">100Ω</td>
+   <td class="td-kicad1"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf</a></td>
+   <td class="td-kicad1">R_0603</td>
+   <td class="td-user1">100mW Thick Film Resistors 75V ±1% ±200ppm/°C 100Ω 0603 Chip Resistor - Surface Mount ROHS</td>
+   <td class="td-user1">UNI-ROYAL(Uniroyal Elec)</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="6">
+   <td class="td-gen0">7</td>
+   <td class="td-gen0">1</td>
+   <td class="td-kicad0"><div id="R6"></div>R6</td>
+   <td class="td-kicad0">1kΩ</td>
+   <td class="td-kicad0"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf</a></td>
+   <td class="td-kicad0">R_0603</td>
+   <td class="td-user0">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS</td>
+   <td class="td-user0">UNI-ROYAL(Uniroyal Elec)</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="7">
+   <td class="td-gen1">8</td>
+   <td class="td-gen1">2</td>
+   <td class="td-kicad1"><div id="R5"></div><div id="R4"></div>R4 R5</td>
+   <td class="td-kicad1">4.7kΩ</td>
+   <td class="td-kicad1"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf</a></td>
+   <td class="td-kicad1">R_0603</td>
+   <td class="td-user1">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 4.7kΩ 0603 Chip Resistor - Surface Mount ROHS</td>
+   <td class="td-user1">UNI-ROYAL(Uniroyal Elec)</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="8">
+   <td class="td-gen0">9</td>
+   <td class="td-gen0">2</td>
+   <td class="td-kicad0"><div id="R2"></div><div id="R1"></div>R1 R2</td>
+   <td class="td-kicad0">10kΩ</td>
+   <td class="td-kicad0"><a href="https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf</a></td>
+   <td class="td-kicad0">R_0603</td>
+   <td class="td-user0">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS</td>
+   <td class="td-user0">UNI-ROYAL(Uniroyal Elec)</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="9">
+   <td class="td-gen1">10</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="U5"></div>U5</td>
+   <td class="td-kicad1">BME280</td>
+   <td class="td-kicad1"><a href="https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf">https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</a></td>
+   <td class="td-kicad1">Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</td>
+   <td class="td-user1">3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="10">
+   <td class="td-gen0">11</td>
+   <td class="td-gen0">1</td>
+   <td class="td-kicad0"><div id="U3"></div>U3</td>
+   <td class="td-kicad0">LIS3DH</td>
+   <td class="td-kicad0"><a href="https://www.st.com/resource/en/datasheet/cd00274221.pdf">https://www.st.com/resource/en/datasheet/cd00274221.pdf</a></td>
+   <td class="td-kicad0">LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y_masked</td>
+   <td class="td-user0">3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="11">
+   <td class="td-gen1">12</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="U4"></div>U4</td>
+   <td class="td-kicad1">LTR-303ALS-01</td>
+   <td class="td-kicad1"><a href="https://optoelectronics.liteon.com/upload/download/DS86-2013-0004/LTR-303ALS-01_DS_V1.pdf">https://optoelectronics.liteon.com/upload/download/DS86-2013-0004/LTR-303ALS-01_DS_V1.pdf</a></td>
+   <td class="td-kicad1">Lite-On_LTR-303ALS-01</td>
+   <td class="td-user1">ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+  <tr id="12">
+   <td class="td-gen0">13</td>
+   <td class="td-gen0">1</td>
+   <td class="td-kicad0"><div id="U6"></div>U6</td>
+   <td class="td-kicad0">MAX17048</td>
+   <td class="td-kicad0"><a href="https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf">https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf</a></td>
+   <td class="td-kicad0">TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm</td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+   <td class="td-empty0"></td>
+  </tr>
+  <tr id="13">
+   <td class="td-gen1">14</td>
+   <td class="td-gen1">1</td>
+   <td class="td-kicad1"><div id="U2"></div>U2</td>
+   <td class="td-kicad1">VL53L1CXV0FY1</td>
+   <td class="td-kicad1"><a href="https://www.st.com/resource/en/datasheet/vl53l1x.pdf">https://www.st.com/resource/en/datasheet/vl53l1x.pdf</a></td>
+   <td class="td-kicad1">ST_VL53L1x</td>
+   <td class="td-user1">4m distance ranging ToF sensor, Optical LGA12</td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+   <td class="td-empty1"></td>
+  </tr>
+ </tbody>
+</table>
+<table class="color-ref">
+<tr><th>Color reference for columns:</th></tr>
+<tr><td class="td-kicad0">KiCad Fields (default)</td></tr>
+<tr><td class="td-gen0">Generated Fields</td></tr>
+<tr><td class="td-user0">User Fields</td></tr>
+<tr><td class="td-empty0">Empty Fields</td></tr>
+</table>
+<script>
+  var TGSort = window.TGSort || function(n) {
+    "use strict";
+    function r(n) { return n ? n.length : 0 }
+    function t(n, t, e, o = 0) { for (e = r(n); o < e; ++o) t(n[o], o) }
+    function e(n) { return n.split("").reverse().join("") }
+    function o(n) {
+      var e = n[0];
+      return t(n, function(n) {
+        for (; !n.startsWith(e);) e = e.substring(0, r(e) - 1)
+      }), r(e)
+    }
+    function u(n, r, e = []) {
+      return t(n, function(n) {
+        r(n) && e.push(n)
+      }), e
+    }
+    var a = parseFloat;
+    function i(n, r) {
+      return function(t) {
+        var e = "";
+        return t.replace(n, function(n, t, o) {
+          return e = t.replace(r, "") + "." + (o || "").substring(1)
+        }), a(e)
+      }
+    }
+    var s = i(/^(?:\s*)([+-]?(?:\d+)(?:,\d{3})*)(\.\d*)?$/g, /,/g),
+      c = i(/^(?:\s*)([+-]?(?:\d+)(?:\.\d{3})*)(,\d*)?$/g, /\./g);
+    function f(n) {
+      var t = a(n);
+      return !isNaN(t) && r("" + t) + 1 >= r(n) ? t : NaN
+    }
+    function d(n) {
+      var e = [],
+        o = n;
+      return t([f, s, c], function(u) {
+        var a = [],
+          i = [];
+        t(n, function(n, r) {
+          r = u(n), a.push(r), r || i.push(n)
+        }), r(i) < r(o) && (o = i, e = a)
+      }), r(u(o, function(n) {
+        return n == o[0]
+      })) == r(o) ? e : []
+    }
+    function v(n) {
+      if ("TABLE" == n.nodeName) {
+        for (var a = function(r) {
+            var e, o, u = [],
+              a = [];
+            return function n(r, e) {
+              e(r), t(r.childNodes, function(r) {
+                n(r, e)
+              })
+            }(n, function(n) {
+              "TR" == (o = n.nodeName) ? (e = [], u.push(e), a.push(n)) : "TD" != o && "TH" != o || e.push(n)
+            }), [u, a]
+          }(), i = a[0], s = a[1], c = r(i), f = c > 1 && r(i[0]) < r(i[1]) ? 1 : 0, v = f + 1, p = i[f], h = r(p), l = [], g = [], N = [], m = v; m < c; ++m) {
+          for (var T = 0; T < h; ++T) {
+            r(g) < h && g.push([]);
+            var C = i[m][T],
+              L = C.textContent || C.innerText || "";
+            g[T].push(L.trim())
+          }
+          N.push(m - v)
+        }
+        t(p, function(n, t) {
+          l[t] = 0;
+          var a = n.classList;
+          a.add("tg-sort-header"), n.addEventListener("click", function() {
+            var n = l[t];
+            ! function() {
+              for (var n = 0; n < h; ++n) {
+                var r = p[n].classList;
+                r.remove("tg-sort-asc"), r.remove("tg-sort-desc"), l[n] = 0
+              }
+            }(), (n = 1 == n ? -1 : +!n) && a.add(n > 0 ? "tg-sort-asc" : "tg-sort-desc"), l[t] = n;
+            var i, f = g[t],
+              m = function(r, t) {
+                return n * f[r].localeCompare(f[t]) || n * (r - t)
+              },
+              T = function(n) {
+                var t = d(n);
+                if (!r(t)) {
+                  var u = o(n),
+                    a = o(n.map(e));
+                  t = d(n.map(function(n) {
+                    return n.substring(u, r(n) - a)
+                  }))
+                }
+                return t
+              }(f);
+            (r(T) || r(T = r(u(i = f.map(Date.parse), isNaN)) ? [] : i)) && (m = function(r, t) {
+              var e = T[r],
+                o = T[t],
+                u = isNaN(e),
+                a = isNaN(o);
+              return u && a ? 0 : u ? -n : a ? n : e > o ? n : e < o ? -n : n * (r - t)
+            });
+            var C, L = N.slice();
+            L.sort(m);
+            for (var E = v; E < c; ++E)(C = s[E].parentNode).removeChild(s[E]);
+            for (E = v; E < c; ++E) C.appendChild(s[v + L[E - v]])
+          })
+        })
+      }
+    }
+    n.addEventListener("DOMContentLoaded", function() {
+      for (var t = n.getElementsByClassName("content-table"), e = 0; e < r(t); ++e) try {
+        v(t[e])
+      } catch (n) {}
+    })
+  }(document)
+</script>
+
+<!-- Interactive Theme Logic -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const toggleBtn = document.getElementById('theme-toggle');
+    const iconLight = document.getElementById('icon-light');
+    const iconDark = document.getElementById('icon-dark');
+    const iconAuto = document.getElementById('icon-auto');
+
+    function updateIcons(theme) {
+        iconLight.style.display = theme === 'light' ? 'block' : 'none';
+        iconDark.style.display = theme === 'dark' ? 'block' : 'none';
+        iconAuto.style.display = theme === 'auto' ? 'block' : 'none';
+    }
+
+    function applyTheme(theme) {
+        if (theme === 'dark' || (theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        } else {
+            document.documentElement.removeAttribute('data-theme');
+        }
+        updateIcons(theme);
+        toggleBtn.title = `Theme: ${theme.charAt(0).toUpperCase() + theme.slice(1)} (Click to change)`;
+    }
+
+    let currentTheme = localStorage.getItem('kibot-theme') || 'auto';
+    applyTheme(currentTheme);
+
+    // Cycle through themes on click
+    toggleBtn.addEventListener('click', () => {
+        if (currentTheme === 'auto') currentTheme = 'light';
+        else if (currentTheme === 'light') currentTheme = 'dark';
+        else currentTheme = 'auto';
+
+        localStorage.setItem('kibot-theme', currentTheme);
+        applyTheme(currentTheme);
+    });
+
+    // Listen for OS theme changes if in 'auto' mode
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+        if (currentTheme === 'auto') {
+            applyTheme('auto');
+        }
+    });
+  });
+</script>
+
+</body></html>
