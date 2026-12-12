@@ -31,4 +31,5 @@ kibot_*.kicad_pcb
 kibot_*.kicad_dru
 *.kicad_prl
 kibot_*.kicad_pro
-
+KiRI/
+HTML/

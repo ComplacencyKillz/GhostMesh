@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/home/renny/repos/GhostMesh/kicad/templatized-project/GhostMesh/GhostMesh.kicad_sch</source>
-    <date>2026-12-11T22:03:47+0000</date>
+    <date>2026-12-12T09:11:47+0000</date>
     <tool>Eeschema 9.0.7+1</tool>
     <textvar name="ASSEMBLY_NOTES">ASSEMBLY NOTES (UNLESS OTHERWISE SPECIFIED)
 
@@ -62,9 +62,9 @@
 
 	BOARD SIZE				62.230 × 33.020 mm
 	BOARD THICKNESS		1.660 mm
-	TRACE WIDTH			0.150 mm
+	TRACE WIDTH			0.200 mm
 	TRACE TO TRACE		0.200 mm
-	MIN. HOLE (PTH)			0.250 mm
+	MIN. HOLE (PTH)			0.300 mm
 	MIN. HOLE (NPTH)		N/A mm
 	ANNULAR RING			0.150 mm
 	COPPER TO HOLE		0.254 mm
@@ -74,7 +74,7 @@
 11)	REFER TO IMPEDANCE TABLE FOR IMPEDANCE CONTROL REQUIREMENTS.
 
 12)	CONFIRM SPACE WIDTHS AND SPACINGS.</textvar>
-    <textvar name="GIT_HASH_PCB">6be0855</textvar>
+    <textvar name="GIT_HASH_PCB">04d91e9</textvar>
     <textvar name="GIT_HASH_SCH">16f5293</textvar>
     <textvar name="GIT_URL">https://github.com/ComplacencyKillz/GhostMesh</textvar>
     <textvar name="PROJECT_NAME">GhostMesh</textvar>
@@ -83,8 +83,8 @@
     <textvar name="RELEASE_BODY_1.0.2"/>
     <textvar name="RELEASE_BODY_1.1.0"/>
     <textvar name="RELEASE_BODY_UNRELEASED">Version Unreleased not found.</textvar>
-    <textvar name="RELEASE_DATE">24-Oct-2026</textvar>
-    <textvar name="RELEASE_DATE_NUM">2026-10-24</textvar>
+    <textvar name="RELEASE_DATE">11-Dec-2026</textvar>
+    <textvar name="RELEASE_DATE_NUM">2026-12-11</textvar>
     <textvar name="RELEASE_TITLE_1.0.0"/>
     <textvar name="RELEASE_TITLE_1.0.1"/>
     <textvar name="RELEASE_TITLE_1.0.2"/>
@@ -280,6 +280,8 @@
         <field name="Tolerance">±10%</field>
         <field name="Capacitance">100nF</field>
         <field name="Temperature Coefficient">X7R</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:C_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf</field>
         <field name="Description">50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS</field>
@@ -299,6 +301,8 @@
       <property name="Tolerance" value="±10%"/>
       <property name="Capacitance" value="100nF"/>
       <property name="Temperature Coefficient" value="X7R"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
@@ -325,6 +329,8 @@
         <field name="Tolerance">±10%</field>
         <field name="Capacitance">100nF</field>
         <field name="Temperature Coefficient">X7R</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:C_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf</field>
         <field name="Description">50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS</field>
@@ -344,6 +350,8 @@
       <property name="Tolerance" value="±10%"/>
       <property name="Capacitance" value="100nF"/>
       <property name="Temperature Coefficient" value="X7R"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
@@ -370,6 +378,8 @@
         <field name="Tolerance">±10%</field>
         <field name="Capacitance">100nF</field>
         <field name="Temperature Coefficient">X7R</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:C_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf</field>
         <field name="Description">50V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS</field>
@@ -389,6 +399,8 @@
       <property name="Tolerance" value="±10%"/>
       <property name="Capacitance" value="100nF"/>
       <property name="Temperature Coefficient" value="X7R"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
@@ -397,15 +409,21 @@
     </comp>
     <comp ref="J3">
       <value>Batt Connector</value>
-      <footprint>Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</footprint>
+      <footprint>0_Ghostmesh:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_widened</footprint>
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x02, script generated</description>
       <fields>
-        <field name="Footprint">Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C160237</field>
+        <field name="Footprint">0_Ghostmesh:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_widened</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x02, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x02_Socket" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C160237"/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -436,6 +454,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±100ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -458,6 +478,8 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±100ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -487,6 +509,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±100ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 10kΩ 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -509,11 +533,101 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±100ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
       <tstamps>e8d0220c-a754-4108-958b-6eec67f55321</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="Sheetname" value="Section A - I2C BUS"/>
+      <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>3318caf1-d1fe-4022-b911-d50d29356532</tstamps>
+    </comp>
+    <comp ref="TP2">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="Sheetname" value="Section A - I2C BUS"/>
+      <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>7ebc863f-1608-497a-9866-4764a9ccd37f</tstamps>
+    </comp>
+    <comp ref="TP3">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="Sheetname" value="Section A - I2C BUS"/>
+      <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>c61727d1-f827-4afb-ad1a-58a2a879553f</tstamps>
+    </comp>
+    <comp ref="TP5">
+      <value>TestPoint</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <datasheet>~</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="Sheetname" value="Section A - I2C BUS"/>
+      <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
+      <tstamps>2d75e3be-8d8a-40af-a44f-752c8da5e546</tstamps>
     </comp>
     <comp ref="U2">
       <value>VL53L1CXV0FY1</value>
@@ -521,11 +635,17 @@
       <datasheet>https://www.st.com/resource/en/datasheet/vl53l1x.pdf</datasheet>
       <description>4m distance ranging ToF sensor, Optical LGA12</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C190004</field>
         <field name="Footprint">Sensor_Distance:ST_VL53L1x</field>
         <field name="Datasheet">https://www.st.com/resource/en/datasheet/vl53l1x.pdf</field>
         <field name="Description">4m distance ranging ToF sensor, Optical LGA12</field>
       </fields>
       <libsource lib="Sensor_Distance" part="VL53L1CXV0FY1" description="4m distance ranging ToF sensor, Optical LGA12"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C190004"/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_keywords" value="VL53L1x ToF"/>
@@ -535,15 +655,21 @@
     </comp>
     <comp ref="U3">
       <value>LIS3DH</value>
-      <footprint>Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</footprint>
+      <footprint>0_Ghostmesh:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y_masked</footprint>
       <datasheet>https://www.st.com/resource/en/datasheet/cd00274221.pdf</datasheet>
       <description>3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16</description>
       <fields>
-        <field name="Footprint">Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C15134</field>
+        <field name="Footprint">0_Ghostmesh:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y_masked</field>
         <field name="Datasheet">https://www.st.com/resource/en/datasheet/cd00274221.pdf</field>
         <field name="Description">3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16</field>
       </fields>
       <libsource lib="Sensor_Motion" part="LIS3DH" description="3-Axis Accelerometer, 2/4/8/16g range, I2C/SPI interface, LGA-16"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C15134"/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_keywords" value="3-axis accelerometer i2c spi mems"/>
@@ -558,12 +684,16 @@
       <description>ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V</description>
       <fields>
         <field name="LCSC">C364577</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:Lite-On_LTR-303ALS-01</field>
         <field name="Datasheet">https://optoelectronics.liteon.com/upload/download/DS86-2013-0004/LTR-303ALS-01_DS_V1.pdf</field>
         <field name="Description">ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V</field>
       </fields>
       <libsource lib="PCM_JLCPCB-Extended" part="Sensor, LTR-303" description="ambient light sensor, i2c interface, 0.01 to 64k lux, 2.4-3.6V"/>
       <property name="LCSC" value="C364577"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_keywords" value="ambient light sensor i2c"/>
@@ -578,12 +708,16 @@
       <description>3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8</description>
       <fields>
         <field name="LCSC">C92489</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering</field>
         <field name="Datasheet">https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf</field>
         <field name="Description">3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8</field>
       </fields>
       <libsource lib="PCM_JLCPCB-Extended" part="Sensor, BME280" description="3-in-1 sensor, humidity, pressure, temperature, I2C and SPI interface, 1.71-3.6V, LGA-8"/>
       <property name="LCSC" value="C92489"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <property name="ki_keywords" value="Bosch pressure humidity temperature environment environmental measurement digital"/>
@@ -596,11 +730,17 @@
       <footprint>Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm</footprint>
       <datasheet>https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf</datasheet>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C2682616</field>
         <field name="Footprint">Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm</field>
         <field name="Datasheet">https://www.analog.com/media/en/technical-documentation/data-sheets/max17048-max17049.pdf</field>
         <field name="Description"/>
       </fields>
       <libsource lib="max17048" part="MAX17048" description=""/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C2682616"/>
       <property name="Sheetname" value="Section A - I2C BUS"/>
       <property name="Sheetfile" value="Section A - Title A.kicad_sch"/>
       <sheetpath names="/Project Architecture/Section A - I2C BUS/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/f06537ee-772d-44d3-8c50-e0ba41038c9c/"/>
@@ -622,6 +762,8 @@
         <field name="Category">Diodes,Diodes - General Purpose</field>
         <field name="Manufacturer">hongjiacheng</field>
         <field name="Part">1N4007W</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:D_SOD-123FL</field>
         <field name="Datasheet">https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2309251425_hongjiacheng-1N4007W_C18199088.pdf</field>
         <field name="Description">Independent Type 1A 1kV 1V@1.0A SOD-123FL Diodes - General Purpose ROHS</field>
@@ -637,6 +779,8 @@
       <property name="Category" value="Diodes,Diodes - General Purpose"/>
       <property name="Manufacturer" value="hongjiacheng"/>
       <property name="Part" value="1N4007W"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="D_*"/>
@@ -645,15 +789,19 @@
     </comp>
     <comp ref="J1">
       <value>Flipper_8_pin</value>
-      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal</footprint>
+      <footprint>0_Ghostmesh:PinHeader_1x08_P2.54mm_Horizontal_chopped</footprint>
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x08, script generated</description>
       <fields>
-        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">0_Ghostmesh:PinHeader_1x08_P2.54mm_Horizontal_chopped</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x08, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x08_Pin" description="Generic connector, single row, 01x08, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -663,15 +811,19 @@
     </comp>
     <comp ref="J2">
       <value>Flipper_10_pin</value>
-      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Horizontal</footprint>
+      <footprint>0_Ghostmesh:PinHeader_1x10_P2.54mm_Horizontal_chopped</footprint>
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x10, script generated</description>
       <fields>
-        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Horizontal</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="Footprint">0_Ghostmesh:PinHeader_1x10_P2.54mm_Horizontal_chopped</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x10, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x10_Pin" description="Generic connector, single row, 01x10, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -685,11 +837,17 @@
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x03, script generated</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C52016391</field>
         <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x03, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x03_Pin" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C52016391"/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -703,11 +861,17 @@
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x04, script generated</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C52016392</field>
         <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x04, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x04_Pin" description="Generic connector, single row, 01x04, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C52016392"/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -721,11 +885,17 @@
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x03, script generated</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C52016391</field>
         <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x03, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x03_Socket" description="Generic connector, single row, 01x03, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C52016391"/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -739,11 +909,15 @@
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x02, script generated</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x02, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x02_Socket" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -757,11 +931,15 @@
       <datasheet>~</datasheet>
       <description>Generic connector, single row, 01x02, script generated</description>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
         <field name="Datasheet">~</field>
         <field name="Description">Generic connector, single row, 01x02, script generated</field>
       </fields>
       <libsource lib="Connector" part="Conn_01x02_Socket" description="Generic connector, single row, 01x02, script generated"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="connector"/>
@@ -777,6 +955,9 @@
       <fields>
         <field name="Sim.Device">NPN</field>
         <field name="Sim.Pins">1=B 2=C 3=E</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
+        <field name="LCSC">C115272</field>
         <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
         <field name="Datasheet">https://www.onsemi.com/pub/Collateral/PN2222-D.PDF</field>
         <field name="Description">1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, SOT-223</field>
@@ -784,6 +965,9 @@
       <libsource lib="Transistor_BJT" part="PZT2222A" description="1A Ic, 40V Vce, NPN Transistor, General Purpose Transistor, SOT-223"/>
       <property name="Sim.Device" value="NPN"/>
       <property name="Sim.Pins" value="1=B 2=C 3=E"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
+      <property name="LCSC" value="C115272"/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_keywords" value="NPN General Puprose Transistor SMD"/>
@@ -816,6 +1000,8 @@
         <field name="Gate Threshold Voltage (Vgs(th)@Id)">1.5V@250uA</field>
         <field name="Drain Source On Resistance (RDS(on)@Vgs,Id)">26.5mΩ@10V,5.7A</field>
         <field name="Total Gate Charge (Qg@Vgs)">7nC@4.5V</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:Q_SOT-23</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_1811081213_Alpha---Omega-Semicon-AO3400A_C20917.pdf</field>
         <field name="Description">30V 5.7A 26.5mΩ@10V,5.7A 1.4W 1.5V@250uA 1 N-Channel SOT-23-3L MOSFETs ROHS</field>
@@ -840,6 +1026,8 @@
       <property name="Gate Threshold Voltage (Vgs(th)@Id)" value="1.5V@250uA"/>
       <property name="Drain Source On Resistance (RDS(on)@Vgs,Id)" value="26.5mΩ@10V,5.7A"/>
       <property name="Total Gate Charge (Qg@Vgs)" value="7nC@4.5V"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="Q_*"/>
@@ -869,6 +1057,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±200ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±1% ±200ppm/°C 100Ω 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -891,6 +1081,8 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±200ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -920,6 +1112,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±100ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 4.7kΩ 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -942,6 +1136,8 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±100ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -971,6 +1167,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±100ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 4.7kΩ 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -993,6 +1191,8 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±100ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -1022,6 +1222,8 @@
         <field name="Operating Temperature Range">-55°C~+155°C</field>
         <field name="Tolerance">±1%</field>
         <field name="Temperature Coefficient">±100ppm/°C</field>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">PCM_JLCPCB:R_0603</field>
         <field name="Datasheet">https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf</field>
         <field name="Description">100mW Thick Film Resistors 75V ±100ppm/°C ±1% 1kΩ 0603 Chip Resistor - Surface Mount ROHS</field>
@@ -1044,6 +1246,8 @@
       <property name="Operating Temperature Range" value="-55°C~+155°C"/>
       <property name="Tolerance" value="±1%"/>
       <property name="Temperature Coefficient" value="±100ppm/°C"/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
@@ -1054,13 +1258,19 @@
       <value>Heltec V3/V4</value>
       <footprint>0_Ghostmesh:heltech v4</footprint>
       <fields>
+        <field name="Config"/>
+        <field name="Manufacturer Part Number"/>
         <field name="Footprint">0_Ghostmesh:heltech v4</field>
         <field name="Datasheet"/>
         <field name="Description"/>
       </fields>
       <libsource lib="personal_kit" part="heltech_v4" description=""/>
+      <property name="Config" value=""/>
+      <property name="Manufacturer Part Number" value=""/>
       <property name="Sheetname" value="Section B - Non I2C peripherals"/>
       <property name="Sheetfile" value="Section B - TItle B.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="dnp"/>
       <sheetpath names="/Project Architecture/Section B - Non I2C peripherals/" tstamps="/c5103ceb-5325-4a84-a025-9638a412984e/e744f3ce-03a6-44a6-8792-1447ef232b9a/"/>
       <tstamps>8021d039-7e02-48ac-89fd-0ee7d3b8dc83</tstamps>
     </comp>
@@ -1190,6 +1400,24 @@
         <pin num="8" name="Pin_8" type="passive"/>
         <pin num="9" name="Pin_9" type="passive"/>
         <pin num="10" name="Pin_10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="PCM_JLCPCB-Capacitors" part="0603,100nF">
@@ -1679,6 +1907,7 @@
       <node ref="R2" pin="1" pintype="passive"/>
       <node ref="R4" pin="1" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="37" pinfunction="Ve" pintype="bidirectional"/>
       <node ref="U1" pin="38" pinfunction="Ve" pintype="bidirectional"/>
       <node ref="U2" pin="1" pinfunction="AVDDVCSEL" pintype="power_in"/>
@@ -1728,6 +1957,7 @@
       <node ref="J9" pin="1" pinfunction="Pin_1" pintype="passive"/>
       <node ref="Q2" pin="3" pinfunction="E" pintype="passive"/>
       <node ref="Q4" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="gnd" pintype="bidirectional"/>
       <node ref="U1" pin="40" pinfunction="gnd" pintype="bidirectional"/>
       <node ref="U2" pin="12" pinfunction="GND" pintype="passive"/>
@@ -1792,6 +2022,7 @@
     </net>
     <net code="20" name="SCL" class="Default">
       <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="GPIO42" pintype="bidirectional"/>
       <node ref="U2" pin="10" pinfunction="SCL" pintype="input"/>
       <node ref="U3" pin="4" pinfunction="SPC" pintype="input"/>
@@ -1801,6 +2032,7 @@
     </net>
     <net code="21" name="SDA" class="Default">
       <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="GPIO41" pintype="bidirectional"/>
       <node ref="U2" pin="9" pinfunction="SDA" pintype="bidirectional"/>
       <node ref="U3" pin="6" pinfunction="SDI" pintype="input"/>
@@ -1865,16 +2097,16 @@
       <node ref="U1" pin="14" pinfunction="GPIO3" pintype="bidirectional+no_connect"/>
     </net>
     <net code="40" name="unconnected-(U1-GPIO15-Pad19)" class="Default">
-      <node ref="U1" pin="19" pinfunction="GPIO15" pintype="bidirectional"/>
+      <node ref="U1" pin="19" pinfunction="GPIO15" pintype="bidirectional+no_connect"/>
     </net>
     <net code="41" name="unconnected-(U1-GPIO16-Pad20)" class="Default">
-      <node ref="U1" pin="20" pinfunction="GPIO16" pintype="bidirectional"/>
+      <node ref="U1" pin="20" pinfunction="GPIO16" pintype="bidirectional+no_connect"/>
     </net>
     <net code="42" name="unconnected-(U1-GPIO17-Pad21)" class="Default">
-      <node ref="U1" pin="21" pinfunction="GPIO17" pintype="bidirectional"/>
+      <node ref="U1" pin="21" pinfunction="GPIO17" pintype="bidirectional+no_connect"/>
     </net>
     <net code="43" name="unconnected-(U1-GPIO18-Pad22)" class="Default">
-      <node ref="U1" pin="22" pinfunction="GPIO18" pintype="bidirectional"/>
+      <node ref="U1" pin="22" pinfunction="GPIO18" pintype="bidirectional+no_connect"/>
     </net>
     <net code="44" name="unconnected-(U1-GPIO19-Pad23)" class="Default">
       <node ref="U1" pin="23" pinfunction="GPIO19" pintype="bidirectional+no_connect"/>

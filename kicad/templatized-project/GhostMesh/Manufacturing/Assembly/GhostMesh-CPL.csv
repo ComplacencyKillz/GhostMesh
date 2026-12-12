@@ -3,9 +3,9 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "C2","100nF","C_0603",66.6650,11.6750,180.0000,bottom
 "C3","100nF","C_0603",93.6325,26.4050,180.0000,bottom
 "D2","1N4007W","D_SOD-123FL",106.8150,13.9250,180.0000,top
-"J1","Flipper_8_pin","PinHeader_1x08_P2.54mm_Horizontal",75.0650,3.1300,-90.0000,top
-"J2","Flipper_10_pin","PinHeader_1x10_P2.54mm_Horizontal",108.0850,3.1300,-90.0000,top
-"J3","Batt Connector","JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal",106.8150,22.8150,90.0000,top
+"J1","Flipper_8_pin","PinHeader_1x08_P2.54mm_Horizontal_chopped",75.0650,3.1300,-90.0000,top
+"J2","Flipper_10_pin","PinHeader_1x10_P2.54mm_Horizontal_chopped",105.5450,3.1300,-90.0000,top
+"J3","Batt Connector","JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal_widened",106.8150,22.8150,90.0000,top
 "J4","IR_Receiver","PinHeader_1x03_P2.54mm_Vertical",111.8950,12.6550,0.0000,top
 "J7","GPS.v3","PinHeader_1x04_P2.54mm_Vertical",104.2750,17.7350,90.0000,top
 "J9","Switch","PinSocket_1x03_P2.54mm_Vertical",106.1800,29.8000,90.0000,top
@@ -19,9 +19,8 @@ Ref,Val,Package,PosX,PosY,Rot,Side
 "R4","4.7kΩ","R_0603",70.6200,26.8100,90.0000,bottom
 "R5","4.7kΩ","R_0603",73.1600,26.8100,90.0000,bottom
 "R6","1kΩ","R_0603",87.9500,10.7500,0.0000,bottom
-"U1","Heltec V3/V4","heltech v4",55.3800,29.8000,-90.0000,top
 "U2","VL53L1CXV0FY1","ST_VL53L1x",56.7950,18.8400,0.0000,bottom
-"U3","LIS3DH","LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y",80.1000,12.3850,180.0000,bottom
+"U3","LIS3DH","LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y_masked",80.1000,12.3850,180.0000,bottom
 "U4","LTR-303ALS-01","Lite-On_LTR-303ALS-01",55.6450,26.6400,180.0000,bottom
 "U5","BME280","Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering",62.4700,12.7800,180.0000,bottom
 "U6","MAX17048","TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm",97.0075,26.1050,0.0000,bottom
